@@ -7,10 +7,27 @@
     <link rel="stylesheet" href="./style.css">
     <title>Sprout</title>
     <!-- Portal SDK scripts are injected by Vite (youtube / crazygames / gamedistribution). -->
-  <script type="module" crossorigin src="/sprout-playables-demo/assets/index-BWhd0xi8.js"></script>
+  <script type="module" crossorigin src="/sprout-playables-demo/assets/index-OYJHGfoV.js"></script>
   <link rel="modulepreload" crossorigin href="/sprout-playables-demo/assets/phaser-HlBRf90L.js">
 </head>
 <body>
+    <!-- A3 boot splash: paints before Phaser; progress wired from Preloader. -->
+    <div id="bootSplash" class="boot-splash" role="status" aria-live="polite" aria-label="Loading Sprout">
+        <div class="boot-splash-bg" aria-hidden="true"></div>
+        <div class="boot-splash-veil" aria-hidden="true"></div>
+        <div class="boot-splash-ui">
+            <div class="boot-plaque">
+                <div class="boot-title">Sprout</div>
+                <div class="boot-tagline">Tending today’s garden…</div>
+                <div class="boot-bar-wrap">
+                    <div class="boot-bar-track">
+                        <div id="bootSplashFill" class="boot-bar-fill"></div>
+                    </div>
+                    <div class="boot-bar-label">Loading</div>
+                </div>
+            </div>
+        </div>
+    </div>
     <div id="gameParent"></div>
 </body>
 </html>
